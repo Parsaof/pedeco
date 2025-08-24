@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "pixelmon:block/figure/figure_darkrai" },
+    "facing=east":  { "model": "pixelmon:block/figure/figure_darkrai", "y": 90 },
+    "facing=south": { "model": "pixelmon:block/figure/figure_darkrai", "y": 180 },
+    "facing=west":  { "model": "pixelmon:block/figure/figure_darkrai", "y": 270 }
+  }
+}
